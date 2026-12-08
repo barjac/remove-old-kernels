@@ -50,7 +50,7 @@ catered for.
  * algri14 (Russian)
  * aguador (Spanish)
  * umeaboy (Swedish)  
- * Yuri Chornoivan (Ukranian)
+ * Yuri Chornoivan (Ukrainian & Russian)
 
 If you would like to help with other languages, then please read TRANSLATIONS.md
 

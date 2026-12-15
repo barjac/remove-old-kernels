@@ -116,7 +116,7 @@ To switch back to the \fIoriginal\fP configuration use \fB\-F 0\fP.
 
 .TP
 \fB\-h\fP, \fB\-?\fP
-help
+help.
 
 Displays the available options and a key to column 3 of the display.
 
@@ -133,7 +133,7 @@ warning. dnf sets a default value of 3.
 .TP
 \fB\-N\fP \fIN\fP
 Like \fB\-n\fP \fIN\fP but stores the 'number of kernels to keep' persistently
-in the config file. e.g. \fB\-N 4\fP (No effect in LIVE Systems)
+in the config file. e.g. \fB\-N 4\fP. (No effect in LIVE Systems)
 
 It must be run as root to take effect.
 
@@ -142,7 +142,7 @@ It must be run as root to take effect.
 automatic mode. Run once with no questions asked.
 
 Similar to the weekly cron job and will use settings from
-/etc/remove-old-kernels.cfg.
+/etc/remove-old-kernels.cfg
 .br
 It may be used with the -n N option if desired. NOTE: No output is sent to the
 log when run manually.
@@ -176,7 +176,7 @@ in advance.
 
 .TP
 \fB\-F\fP \fIN\fP
-Switch to an alternate configuration file. Persistently. (Must be root)
+Switch to an alternate configuration file. Persistently (must be root).
 
 N is any number from 0 to 9. (0 returns to main configuration file). Alternate
 configuration files need to be prepared in advance.
@@ -185,9 +185,10 @@ configuration files need to be prepared in advance.
 \fB\-t\fP
 Test mode.
 
-A test mode where no kernel is removed, to show what would be done. NOTE: If
-combined with options that change configuration then when run as root those
-options will still work.
+A test mode where no kernel is removed, to show what would be done.
+.br
+NOTE: If combined with options that change configuration then when run as root
+those options will still work.
 
 .TP
 \fB\-p\fP
@@ -251,8 +252,8 @@ None known. Report any issues with the program or documentation to
 https://bugs.mageia.org/
 
 .SH AUTHOR
-\fBremove-old-kernels is by Pierre Jarillon (2018-2021) Jean-Baptiste Biernacki
-(2021) Barry C Jackson (2022-2026)\fP
+Developers of the remove-old-kernels utility: \fBPierre Jarillon (2018–2021),
+Jean-Baptiste Biernacki (2021), Barry C Jackson (2022–2026).\fP
 
 .br
-This document is by Barry C Jackson <barjac@mageia.org>.
+Author of this document: \fBBarry C Jackson <barjac@mageia.org>\fP

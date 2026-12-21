@@ -1,17 +1,17 @@
-# Russian translation
+# Russian translation of remove-old-kernels.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the remove-old-kernels package.
 # algri14 <aliger14@mail.ru>, 2025-2026.
 #
-# Line feed 27, option '-a', agreed with author Barry C Jackson.
-# Перевод строки 27, опция '-a', согласован с автором Barry C Jackson.
+# Line feed; option '-a'; agreed with author Barry C Jackson.
+# Перевод строки; опция '-a'; согласован с автором Barry C Jackson.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: remove-old-kernels\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-25 11:46+0000\n"
-"PO-Revision-Date: 2026-11-06 22:19+0300\n"
+"PO-Revision-Date: 2026-12-15 23:01+0300\n"
 "Last-Translator: algri14 <aliger14@mail.ru>\n"
 "Language-Team: \n"
 "Language: ru\n"
@@ -60,7 +60,7 @@ msgid ""
 "    -t = Test mode, nothing is removed, urpme is simulated. Note: As root "
 "config may be updated"
 msgstr ""
-"    -t = режим тестирования, ничего не удаляется, имитируется работа urpme. "
+"    -t = режим тестирования, ничего не удаляется, имитируется работа 'urpme'. "
 "Примечание: при запуске от root, в сочетании с другими опциями, конфигурация "
 "может быть изменена"
 
@@ -94,7 +94,7 @@ msgstr ""
 
 msgid "    -p = preview the urpme commands which would be used."
 msgstr ""
-"    -p = предварительный просмотр команд, которые будет использовать urpme."
+"    -p = предварительный просмотр команд, которые будет использовать 'urpme'."
 
 msgid "    -q = advanced mode, this time only - see man page."
 msgstr ""
